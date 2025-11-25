@@ -1401,22 +1401,23 @@
                 
             <!-- CONTACT FORM START -->
             <div class="section-full p-tb80 mobile-page-padding bg-center bg-no-repeat bg-fixed" style="background-image:url(images/background/bg-form.jpg);">
-				<div class="section-content">
+                <div class="section-content">
                     <div class="container get-in-touch-form">
                         <!-- TITLE START -->
                         <div class="section-head">
                             <div class="sx-separator-outer separator-left">
                                 <div class="sx-separator bg-white bg-moving bg-repeat-x" style="background-image:url(images/background/cross-line2.png)">
-                                    <h3 class="sep-line-one">Contact Us</h3>
+                                    <h3 class="sep-line-one">Get a Quote</h3>
                                 </div>
                             </div>
                         </div>                   
                         <!-- TITLE END -->                         
+
                         <div class="row">
+                            <!-- FORM LEFT SIDE -->
                             <div class="col-lg-6 col-md-12 col-sm-12">
                                 <div class="contact-home1-left contact-home1-left-v2 shadow-lg bg-white p-a30" style="background-image:url(images/background/bg-map.png)">
-                                    <!-- <form class="cons-contact-form2 form-transparent" method="post" action="form-handler2.php"> -->
-                                      
+                                    <form class="cons-contact-form2 form-transparent" method="post" action="form-handler2.php">
                                         <div class="input input-animate">
                                             <label for="name">Name</label>
                                             <input type="text" name="username"  id="name" required>
@@ -1435,24 +1436,94 @@
                                             <span class="spin"></span>
                                         </div>   
                                         
+                                        <div class="input input-animate select-container">
+                                            <label for="services">Services</label>
+                                            <select name="services" id="services" required>
+                                                <option value="" disabled hidden selected></option> 
+                                                <option value="builds">Custom New Builds</option>
+                                                <option value="homes">Custom Homes</option>
+                                                <option value="interior">Interior Fit-outs</option>
+                                            </select>
+                                            <span class="spin"></span>
+                                        </div>
+
                                         <div class="input input-animate">
-                                            <label for="message">Textarea</label>
+                                            <label for="message">Message</label>
                                             <textarea name="message"  id="message" required></textarea>
                                             <span class="spin"></span>
                                         </div>
                                         
                                         <div class="text-left p-t10">
-                                            <button type="submit" class="site-button-secondry btn-half ">
-                                             <span>  Submit Now</span>
+                                            <button type="submit" class="site-button-secondry btn-half">
+                                            <span>Submit Now</span>
                                             </button>
                                         </div>    
                                     </form>
                                 </div>
                             </div> 
-                        </div>
+
+                            <!-- FAQ RIGHT SIDE -->
+                            <div class="col-lg-6 col-md-12 col-sm-12">
+                                <div class="faq-section p-a30 bg-white shadow-lg" style="background-image:url(images/background/bg-map.png)">
+                                    <h4>Frequently Asked Questions</h4>
+                                    
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <span class="question-text">Can Pinnacle Homes design a home according to my unique preferences?</span>
+                                            <span class="toggle-icon">+</span>
+                                        </div>
+                                        <div class="faq-answer">
+                                            Yes! We specialize in creating Custom Homes and New Builds tailored to your lifestyle, needs, and aesthetic vision.
+                                        </div>
+                                    </div>
+
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <span class="question-text">Do you provide interior fit-outs for existing homes?</span>
+                                            <span class="toggle-icon">+</span>
+                                        </div>
+                                        <div class="faq-answer">
+                                            Absolutely. Our Interior Fit-out service transforms your space with expert design and high-quality craftsmanship.
+                                        </div>
+                                    </div>
+
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <span class="question-text">How do I get a quote from Pinnacle Homes?</span>
+                                            <span class="toggle-icon">+</span> 
+                                        </div>
+                                        <div class="faq-answer">
+                                            You can submit a request through our contact form, email us at info@pinnaclehomesnsw.com.au, or call 0401 921 014. We typically respond within 24 hours.
+                                        </div>
+                                    </div>
+
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <span class="question-text">What is the average project timeline for a custom home?</span>
+                                            <span class="toggle-icon">+</span>
+                                        </div>
+                                        <div class="faq-answer">
+                                            Project timelines vary depending on the scope, but our team provides a clear schedule and regular updates to ensure your build is completed efficiently.
+                                        </div>
+                                    </div>
+
+                                    <div class="faq-item">
+                                        <div class="faq-question">
+                                            <span class="question-text">Is Pinnacle Homes fully licensed and insured?</span>
+                                            <span class="toggle-icon">+</span> 
+                                        </div>
+                                        <div class="faq-answer">
+                                            Yes, we are fully licensed and insured, giving you peace of mind throughout your custom home project.
+                                        </div>
+                                    </div>
+                                </div>
+                            </div> 
+                        </div> <!-- end row -->
+
                     </div>
                 </div>               
-            </div>        
+            </div>
+
             
             
         <!-- CONTENT END -->

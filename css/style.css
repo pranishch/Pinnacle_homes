@@ -14332,6 +14332,131 @@ color:#fff;
 .faq-list{margin-bottom:30px;}	
 }
 
+/*====================================
+ 		FAQ section
+ ===================================== */
+.faq-item {
+    border-bottom: 1px solid #ddd;
+    margin-bottom: 20px; 
+	padding: 15px 0; 
+}
+
+.faq-question {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.faq-question .question-text {
+    flex: 1;
+}
+
+.faq-question .toggle-icon {
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+.faq-answer {
+    display: none;
+    margin-top: 5px;
+    margin-left: 0; 
+    color: #555;
+    line-height: 1.6;
+}
+@media only screen and (max-width: 787px) {
+    .get-in-touch-form .row {
+        flex-direction: column;
+    }
+
+    .get-in-touch-form .col-lg-6,
+    .get-in-touch-form .col-md-12,
+    .get-in-touch-form .col-sm-12 {
+        width: 100%;
+        max-width: 100%;
+        margin-bottom: 20px;
+    }
+
+    .contact-home1-left.contact-home1-left-v2,
+    .faq-section {
+        padding: 20px;
+    }
+
+    .faq-section h4 {
+        font-size: 18px;
+        margin-bottom: 15px;
+    }
+
+    .faq-question {
+        font-size: 14px;
+		margin-bottom: 8px;
+    }
+
+    .faq-question .toggle-icon {
+        font-size: 16px;
+        margin-left: 8px;
+    }
+
+    .faq-answer {
+        font-size: 14px;
+        line-height: 1.5;
+        margin-top: 3px;
+    }
+
+    .input input,
+    .input textarea,
+    .input select#services {
+        font-size: 14px;
+    }
+
+    .site-button-secondry.btn-half {
+        font-size: 14px;
+        padding: 8px 15px;
+    }
+
+    .input .spin {
+        height: 2px;
+    }
+}
+/*================ Get a Quote---> service dropdown ============= */
+
+.input.select-container select#services {
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    appearance: none; 
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    width: 100%;
+    padding: 8px 0; 
+    color: transparent;   
+    cursor: pointer;
+    text-indent: 0.01px; 
+    position: relative;
+}
+
+.input.select-container select#services::-ms-expand {
+    display: none;
+}
+
+.input.select-container::after {
+    content: "▼";
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 12px;
+    color: #999;
+}
+
+.input.select-container select#services option {
+    color: #000; 
+}
+
+
 /*-----------------------------------------------
 	boxed style
 --------------------------------------------------*/

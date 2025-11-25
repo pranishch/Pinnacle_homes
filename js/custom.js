@@ -359,6 +359,24 @@ function sticky_header(){
 	});
 	}	
 	
+// FAQ Toggle
+document.addEventListener("DOMContentLoaded", function() {
+    document.querySelectorAll('.faq-question').forEach(item => {
+        item.addEventListener('click', () => {
+            const answer = item.nextElementSibling;
+            const icon = item.querySelector('.toggle-icon');
+
+            if (answer.style.display === "block") {
+                answer.style.display = "none";
+                icon.textContent = "+";
+            } else {
+                answer.style.display = "block";
+                icon.textContent = "-";
+            }
+        });
+    });
+});
+	
 		
 //________ Project carousel  function by = owl.carousel.js________//	
 
